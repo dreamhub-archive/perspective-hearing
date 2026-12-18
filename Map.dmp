@@ -1,0 +1,16 @@
+"a" = (/turf/Turf,/area)
+"b" = (/obj/Music_Orb,/turf/Turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaabaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+aaaaaaaaaaa
+"}
