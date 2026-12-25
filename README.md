@@ -17,7 +17,7 @@ A music orb sits on a small sample map playing a MIDI track, and the volume you 
 | **Contents** | 1 source file · 1 map · 3 icon sheets · 1 sound |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/perspective-hearing
+https://atomixentertainment.org/perspective-hearing
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
